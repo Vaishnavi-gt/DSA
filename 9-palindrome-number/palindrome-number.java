@@ -15,7 +15,7 @@ class Solution {
 	
 	public static boolean isPalindrome(int num) {
             if(num<0)return false;
-
+            
 	        int Original=num;
 	        int rev=0;
 	        while(num != 0){
